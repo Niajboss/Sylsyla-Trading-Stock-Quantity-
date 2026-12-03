@@ -21,8 +21,6 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - uses: android-actions/setup-android@v3
-
       - name: Extract project ZIP
         run: unzip Sylsyla_Trading_Stock_Quantity_Source.zip
 
